@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Мое Приложение</string>
+    <string name="new_contact">Новый контакт</string>
+    <string name="edit_contact">Редактировать</string>
+    <string name="photo">Фото</string>
+    <string name="name">Имя</string>
+    <string name="phone">Телефон</string>
+    <string name="email">Email</string>
+    <string name="description">Описание</string>
+    <string name="save">Сохранить</string>
+    <string name="contact_list">Список контактов</string>
+    <string name="add_contact">Добавить контакт</string>
+    <string name="loading">Загрузка...</string>
+    <string name="call">Позвонить</string>
+    <string name="new_task">Новая задача</string>
+    <string name="edit_task">Редактировать задачу</string>
+    <string name="task_name">Название</string>
+    <string name="task_date">Дата и время</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="close">Закрыть</string>
+    <string name="task_details">Детали задачи</string>
+    <string name="no_tasks">Нет задач</string>
+    <string name="select_date">Выберите дату</string>
+    <string name="weather_almaty">Погода в Алматы</string>
+    <string name="no_weather">Нет прогноза на эту дату</string>
+    <string name="all_calm">Всё спокойно :)</string>
+    <string name="battery">Батарея</string>
+    <string name="weather">Погода</string>
+    <string name="back">Назад</string>
+    <string name="forward">Вперёд</string>
+    <string name="contacts">Контакты</string>
+    <string name="add">Добавить</string>
+    <string name="details">Детали</string>
+    <string name="settings">Настройки</string>
+</resources>

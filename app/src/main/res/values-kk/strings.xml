@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Менің Қолданбам</string>
+    <string name="new_contact">Жаңа байланыс</string>
+    <string name="edit_contact">Өңдеу</string>
+    <string name="photo">Фото</string>
+    <string name="name">Аты</string>
+    <string name="phone">Телефон</string>
+    <string name="email">Email</string>
+    <string name="description">Сипаттама</string>
+    <string name="save">Сақтау</string>
+    <string name="contact_list">Байланыс тізімі</string>
+    <string name="add_contact">Байланыс қосу</string>
+    <string name="loading">Жүктелуде...</string>
+    <string name="call">Қоңырау шалу</string>
+    <string name="new_task">Жаңа тапсырма</string>
+    <string name="edit_task">Тапсырманы өңдеу</string>
+    <string name="task_name">Тапсырма атауы</string>
+    <string name="task_date">Күн мен уақыт</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="delete">Жою</string>
+    <string name="close">Жабу</string>
+    <string name="task_details">Тапсырма мәліметтері</string>
+    <string name="no_tasks">Тапсырмалар жоқ</string>
+    <string name="select_date">Күнді таңдаңыз</string>
+    <string name="weather_almaty">Алматыдағы ауа райы</string>
+    <string name="no_weather">Бұл күнге болжам жоқ</string>
+    <string name="all_calm">Барлығы бейбіт :)</string>
+    <string name="battery">Батарея</string>
+    <string name="weather">Ауа райы</string>
+    <string name="back">Артқа</string>
+    <string name="forward">Алға</string>
+    <string name="contacts">Байланыстар</string>
+    <string name="add">Қосу</string>
+    <string name="details">Мәліметтер</string>
+    <string name="settings">Параметрлер</string>
+</resources>
